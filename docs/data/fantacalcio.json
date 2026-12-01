@@ -1,7 +1,7 @@
 {
   "league_name": "AC Denti League",
   "current_season_id": 6,
-  "generated_at": "2026-11-24T12:59:48",
+  "generated_at": "2026-12-01T15:15:01",
   "seasons": [
     {
       "id": 6,
@@ -18,7 +18,7 @@
               "id": 20,
               "name": "Douvikas",
               "role": "A",
-              "goals": 3,
+              "goals": 5,
               "assists": 0
             },
             {
@@ -229,7 +229,7 @@
               "id": 49,
               "name": "Krstovic",
               "role": "A",
-              "goals": 6,
+              "goals": 7,
               "assists": 2
             },
             {
@@ -271,8 +271,8 @@
               "id": 41,
               "name": "Paz N.",
               "role": "C",
-              "goals": 2,
-              "assists": 3
+              "goals": 3,
+              "assists": 4
             },
             {
               "id": 42,
@@ -293,7 +293,7 @@
               "name": "Zaccagni",
               "role": "C",
               "goals": 2,
-              "assists": 4
+              "assists": 6
             },
             {
               "id": 29,
@@ -384,7 +384,7 @@
               "id": 70,
               "name": "Bobcek",
               "role": "A",
-              "goals": 0,
+              "goals": 3,
               "assists": 0
             },
             {
@@ -419,7 +419,7 @@
               "id": 75,
               "name": "Thuram",
               "role": "A",
-              "goals": 5,
+              "goals": 7,
               "assists": 3
             },
             {
@@ -476,7 +476,7 @@
               "name": "Zaniolo",
               "role": "C",
               "goals": 2,
-              "assists": 0
+              "assists": 1
             },
             {
               "id": 54,
@@ -841,7 +841,7 @@
               "id": 119,
               "name": "Sucic P.",
               "role": "C",
-              "goals": 2,
+              "goals": 3,
               "assists": 0
             },
             {
@@ -1137,7 +1137,7 @@
               "id": 173,
               "name": "Martinez L.",
               "role": "A",
-              "goals": 2,
+              "goals": 3,
               "assists": 0
             },
             {
@@ -1151,7 +1151,7 @@
               "id": 175,
               "name": "Soluè",
               "role": "A",
-              "goals": 1,
+              "goals": 3,
               "assists": 2
             },
             {
@@ -1200,7 +1200,7 @@
               "id": 168,
               "name": "Rabiot",
               "role": "C",
-              "goals": 4,
+              "goals": 5,
               "assists": 4
             },
             {
@@ -1363,7 +1363,7 @@
               "name": "Mora",
               "role": "C",
               "goals": 4,
-              "assists": 0
+              "assists": 1
             },
             {
               "id": 191,
@@ -1510,8 +1510,8 @@
               "id": 224,
               "name": "Malen",
               "role": "A",
-              "goals": 7,
-              "assists": 2
+              "goals": 8,
+              "assists": 3
             },
             {
               "id": 225,
@@ -1574,7 +1574,7 @@
               "name": "Zerbin",
               "role": "C",
               "goals": 0,
-              "assists": 0
+              "assists": 1
             },
             {
               "id": 204,
@@ -1707,7 +1707,7 @@
               "id": 237,
               "name": "Berisha M.",
               "role": "C",
-              "goals": 0,
+              "goals": 1,
               "assists": 0
             },
             {
@@ -1848,14 +1848,14 @@
               "id": 270,
               "name": "Adams C.",
               "role": "A",
-              "goals": 2,
+              "goals": 3,
               "assists": 0
             },
             {
               "id": 271,
               "name": "Castro S.",
               "role": "A",
-              "goals": 1,
+              "goals": 2,
               "assists": 1
             },
             {
@@ -1919,7 +1919,7 @@
               "name": "Konè M.",
               "role": "C",
               "goals": 2,
-              "assists": 0
+              "assists": 1
             },
             {
               "id": 267,
@@ -2088,7 +2088,7 @@
               "name": "Diouf",
               "role": "C",
               "goals": 0,
-              "assists": 2
+              "assists": 3
             },
             {
               "id": 290,
@@ -6313,142 +6313,434 @@
               "team_name": "Pescaramanzia"
             }
           ]
+        },
+        {
+          "id": 57,
+          "season_id": 6,
+          "round_no": 10,
+          "match_date": "30/11/2026",
+          "home_team_id": 10,
+          "away_team_id": 6,
+          "home_score": 1,
+          "away_score": 2,
+          "notes": "",
+          "home_name": "Pescaramanzia",
+          "away_name": "Sporting Lisbronzi",
+          "home_logo": "assets/logos/team_6_10.jpeg",
+          "away_logo": "assets/logos/team_6_6.jpeg",
+          "stats": [
+            {
+              "id": 325,
+              "match_id": 57,
+              "team_id": 10,
+              "player_id": 190,
+              "goals": 0,
+              "assists": 1,
+              "player_name": "Mora",
+              "team_name": "Pescaramanzia"
+            },
+            {
+              "id": 327,
+              "match_id": 57,
+              "team_id": 6,
+              "player_id": 224,
+              "goals": 1,
+              "assists": 1,
+              "player_name": "Malen",
+              "team_name": "Sporting Lisbronzi"
+            },
+            {
+              "id": 326,
+              "match_id": 57,
+              "team_id": 6,
+              "player_id": 219,
+              "goals": 0,
+              "assists": 1,
+              "player_name": "Zerbin",
+              "team_name": "Sporting Lisbronzi"
+            }
+          ]
+        },
+        {
+          "id": 59,
+          "season_id": 6,
+          "round_no": 10,
+          "match_date": "30/11/2026",
+          "home_team_id": 1,
+          "away_team_id": 3,
+          "home_score": 4,
+          "away_score": 0,
+          "notes": "",
+          "home_name": "Extraction Team",
+          "away_name": "Old Towers",
+          "home_logo": "assets/logos/team_6_1.jpeg",
+          "away_logo": "assets/logos/team_6_3.jpeg",
+          "stats": [
+            {
+              "id": 330,
+              "match_id": 59,
+              "team_id": 1,
+              "player_id": 49,
+              "goals": 1,
+              "assists": 0,
+              "player_name": "Krstovic",
+              "team_name": "Extraction Team"
+            },
+            {
+              "id": 328,
+              "match_id": 59,
+              "team_id": 1,
+              "player_id": 41,
+              "goals": 1,
+              "assists": 1,
+              "player_name": "Paz N.",
+              "team_name": "Extraction Team"
+            },
+            {
+              "id": 329,
+              "match_id": 59,
+              "team_id": 1,
+              "player_id": 44,
+              "goals": 0,
+              "assists": 2,
+              "player_name": "Zaccagni",
+              "team_name": "Extraction Team"
+            }
+          ]
+        },
+        {
+          "id": 60,
+          "season_id": 6,
+          "round_no": 10,
+          "match_date": "30/11/2026",
+          "home_team_id": 8,
+          "away_team_id": 4,
+          "home_score": 2,
+          "away_score": 0,
+          "notes": "",
+          "home_name": "Invisibili",
+          "away_name": "New Team",
+          "home_logo": "assets/logos/team_6_8.jpeg",
+          "away_logo": "assets/logos/team_6_4.jpeg",
+          "stats": [
+            {
+              "id": 331,
+              "match_id": 60,
+              "team_id": 4,
+              "player_id": 119,
+              "goals": 1,
+              "assists": 0,
+              "player_name": "Sucic P.",
+              "team_name": "New Team"
+            }
+          ]
+        },
+        {
+          "id": 61,
+          "season_id": 6,
+          "round_no": 10,
+          "match_date": "30/11/2026",
+          "home_team_id": 11,
+          "away_team_id": 13,
+          "home_score": 0,
+          "away_score": 1,
+          "notes": "",
+          "home_name": "Temptation Haaland",
+          "away_name": "Yildiz-Astro",
+          "home_logo": "assets/logos/team_6_11.jpeg",
+          "away_logo": "assets/logos/team_6_13.jpeg",
+          "stats": [
+            {
+              "id": 332,
+              "match_id": 61,
+              "team_id": 11,
+              "player_id": 237,
+              "goals": 1,
+              "assists": 0,
+              "player_name": "Berisha M.",
+              "team_name": "Temptation Haaland"
+            },
+            {
+              "id": 333,
+              "match_id": 61,
+              "team_id": 13,
+              "player_id": 289,
+              "goals": 0,
+              "assists": 1,
+              "player_name": "Diouf",
+              "team_name": "Yildiz-Astro"
+            }
+          ]
+        },
+        {
+          "id": 62,
+          "season_id": 6,
+          "round_no": 10,
+          "match_date": "30/11/2026",
+          "home_team_id": 12,
+          "away_team_id": 5,
+          "home_score": 0,
+          "away_score": 2,
+          "notes": "",
+          "home_name": "Tibia e peroni",
+          "away_name": "Atletico ma non troppo",
+          "home_logo": "assets/logos/team_6_12.jpeg",
+          "away_logo": "assets/logos/team_6_5.png",
+          "stats": [
+            {
+              "id": 337,
+              "match_id": 62,
+              "team_id": 5,
+              "player_id": 20,
+              "goals": 2,
+              "assists": 0,
+              "player_name": "Douvikas",
+              "team_name": "Atletico ma non troppo"
+            },
+            {
+              "id": 336,
+              "match_id": 62,
+              "team_id": 12,
+              "player_id": 270,
+              "goals": 1,
+              "assists": 0,
+              "player_name": "Adams C.",
+              "team_name": "Tibia e peroni"
+            },
+            {
+              "id": 335,
+              "match_id": 62,
+              "team_id": 12,
+              "player_id": 271,
+              "goals": 1,
+              "assists": 0,
+              "player_name": "Castro S.",
+              "team_name": "Tibia e peroni"
+            },
+            {
+              "id": 334,
+              "match_id": 62,
+              "team_id": 12,
+              "player_id": 266,
+              "goals": 0,
+              "assists": 1,
+              "player_name": "Konè M.",
+              "team_name": "Tibia e peroni"
+            }
+          ]
+        },
+        {
+          "id": 63,
+          "season_id": 6,
+          "round_no": 10,
+          "match_date": "30/11/2026",
+          "home_team_id": 7,
+          "away_team_id": 9,
+          "home_score": 5,
+          "away_score": 3,
+          "notes": "",
+          "home_name": "Hellas Madonna",
+          "away_name": "Palermithanos",
+          "home_logo": "assets/logos/team_6_7.jpeg",
+          "away_logo": "assets/logos/team_6_9.png",
+          "stats": [
+            {
+              "id": 339,
+              "match_id": 63,
+              "team_id": 7,
+              "player_id": 70,
+              "goals": 3,
+              "assists": 0,
+              "player_name": "Bobcek",
+              "team_name": "Hellas Madonna"
+            },
+            {
+              "id": 338,
+              "match_id": 63,
+              "team_id": 7,
+              "player_id": 75,
+              "goals": 2,
+              "assists": 0,
+              "player_name": "Thuram",
+              "team_name": "Hellas Madonna"
+            },
+            {
+              "id": 340,
+              "match_id": 63,
+              "team_id": 7,
+              "player_id": 69,
+              "goals": 0,
+              "assists": 1,
+              "player_name": "Zaniolo",
+              "team_name": "Hellas Madonna"
+            },
+            {
+              "id": 342,
+              "match_id": 63,
+              "team_id": 9,
+              "player_id": 173,
+              "goals": 1,
+              "assists": 0,
+              "player_name": "Martinez L.",
+              "team_name": "Palermithanos"
+            },
+            {
+              "id": 341,
+              "match_id": 63,
+              "team_id": 9,
+              "player_id": 168,
+              "goals": 1,
+              "assists": 0,
+              "player_name": "Rabiot",
+              "team_name": "Palermithanos"
+            },
+            {
+              "id": 343,
+              "match_id": 63,
+              "team_id": 9,
+              "player_id": 175,
+              "goals": 2,
+              "assists": 0,
+              "player_name": "Soluè",
+              "team_name": "Palermithanos"
+            }
+          ]
         }
       ],
       "standings": [
-        {
-          "team_id": 10,
-          "name": "Pescaramanzia",
-          "logo": "assets/logos/team_6_10.jpeg",
-          "coach": "Silvia",
-          "played": 9,
-          "wins": 5,
-          "draws": 2,
-          "losses": 2,
-          "gf": 13,
-          "ga": 7,
-          "gd": 6,
-          "points": 17,
-          "position": 1
-        },
         {
           "team_id": 1,
           "name": "Extraction Team",
           "logo": "assets/logos/team_6_1.jpeg",
           "coach": "Francesco",
-          "played": 9,
-          "wins": 5,
+          "played": 10,
+          "wins": 6,
           "draws": 1,
           "losses": 3,
-          "gf": 20,
+          "gf": 24,
           "ga": 18,
-          "gd": 2,
-          "points": 16,
-          "position": 2
-        },
-        {
-          "team_id": 4,
-          "name": "New Team",
-          "logo": "assets/logos/team_6_4.jpeg",
-          "coach": "Federico",
-          "played": 9,
-          "wins": 5,
-          "draws": 1,
-          "losses": 3,
-          "gf": 17,
-          "ga": 15,
-          "gd": 2,
-          "points": 16,
-          "position": 3
+          "gd": 6,
+          "points": 19,
+          "position": 1
         },
         {
           "team_id": 7,
           "name": "Hellas Madonna",
           "logo": "assets/logos/team_6_7.jpeg",
           "coach": "Andrea",
-          "played": 9,
-          "wins": 4,
+          "played": 10,
+          "wins": 5,
           "draws": 3,
           "losses": 2,
-          "gf": 19,
-          "ga": 15,
-          "gd": 4,
-          "points": 15,
-          "position": 4
+          "gf": 24,
+          "ga": 18,
+          "gd": 6,
+          "points": 18,
+          "position": 2
         },
         {
           "team_id": 6,
           "name": "Sporting Lisbronzi",
           "logo": "assets/logos/team_6_6.jpeg",
           "coach": "Riccardo",
-          "played": 9,
-          "wins": 4,
+          "played": 10,
+          "wins": 5,
           "draws": 2,
           "losses": 3,
-          "gf": 16,
-          "ga": 17,
-          "gd": -1,
-          "points": 14,
-          "position": 5
-        },
-        {
-          "team_id": 9,
-          "name": "Palermithanos",
-          "logo": "assets/logos/team_6_9.png",
-          "coach": "Marco",
-          "played": 9,
-          "wins": 4,
-          "draws": 1,
-          "losses": 4,
-          "gf": 19,
-          "ga": 16,
-          "gd": 3,
-          "points": 13,
-          "position": 6
-        },
-        {
-          "team_id": 12,
-          "name": "Tibia e peroni",
-          "logo": "assets/logos/team_6_12.jpeg",
-          "coach": "Yurghi",
-          "played": 9,
-          "wins": 4,
-          "draws": 1,
-          "losses": 4,
           "gf": 18,
-          "ga": 16,
-          "gd": 2,
-          "points": 13,
-          "position": 7
+          "ga": 18,
+          "gd": 0,
+          "points": 17,
+          "position": 3
+        },
+        {
+          "team_id": 10,
+          "name": "Pescaramanzia",
+          "logo": "assets/logos/team_6_10.jpeg",
+          "coach": "Silvia",
+          "played": 10,
+          "wins": 5,
+          "draws": 2,
+          "losses": 3,
+          "gf": 14,
+          "ga": 9,
+          "gd": 5,
+          "points": 17,
+          "position": 4
+        },
+        {
+          "team_id": 4,
+          "name": "New Team",
+          "logo": "assets/logos/team_6_4.jpeg",
+          "coach": "Federico",
+          "played": 10,
+          "wins": 5,
+          "draws": 1,
+          "losses": 4,
+          "gf": 17,
+          "ga": 17,
+          "gd": 0,
+          "points": 16,
+          "position": 5
         },
         {
           "team_id": 13,
           "name": "Yildiz-Astro",
           "logo": "assets/logos/team_6_13.jpeg",
           "coach": "Luca",
-          "played": 9,
-          "wins": 3,
+          "played": 10,
+          "wins": 4,
           "draws": 3,
           "losses": 3,
-          "gf": 13,
+          "gf": 14,
           "ga": 16,
-          "gd": -3,
-          "points": 12,
-          "position": 8
+          "gd": -2,
+          "points": 15,
+          "position": 6
         },
         {
           "team_id": 5,
           "name": "Atletico ma non troppo",
           "logo": "assets/logos/team_6_5.png",
           "coach": "Matteo",
-          "played": 9,
-          "wins": 3,
+          "played": 10,
+          "wins": 4,
           "draws": 2,
           "losses": 4,
-          "gf": 13,
+          "gf": 15,
           "ga": 11,
-          "gd": 2,
-          "points": 11,
+          "gd": 4,
+          "points": 14,
+          "position": 7
+        },
+        {
+          "team_id": 9,
+          "name": "Palermithanos",
+          "logo": "assets/logos/team_6_9.png",
+          "coach": "Marco",
+          "played": 10,
+          "wins": 4,
+          "draws": 1,
+          "losses": 5,
+          "gf": 22,
+          "ga": 21,
+          "gd": 1,
+          "points": 13,
+          "position": 8
+        },
+        {
+          "team_id": 12,
+          "name": "Tibia e peroni",
+          "logo": "assets/logos/team_6_12.jpeg",
+          "coach": "Yurghi",
+          "played": 10,
+          "wins": 4,
+          "draws": 1,
+          "losses": 5,
+          "gf": 18,
+          "ga": 18,
+          "gd": 0,
+          "points": 13,
           "position": 9
         },
         {
@@ -6456,14 +6748,14 @@
           "name": "Invisibili",
           "logo": "assets/logos/team_6_8.jpeg",
           "coach": "Giuseppe",
-          "played": 9,
-          "wins": 2,
+          "played": 10,
+          "wins": 3,
           "draws": 3,
           "losses": 4,
-          "gf": 9,
+          "gf": 11,
           "ga": 14,
-          "gd": -5,
-          "points": 9,
+          "gd": -3,
+          "points": 12,
           "position": 10
         },
         {
@@ -6471,13 +6763,13 @@
           "name": "Old Towers",
           "logo": "assets/logos/team_6_3.jpeg",
           "coach": "Lorenzo",
-          "played": 9,
+          "played": 10,
           "wins": 1,
           "draws": 5,
-          "losses": 3,
+          "losses": 4,
           "gf": 11,
-          "ga": 12,
-          "gd": -1,
+          "ga": 16,
+          "gd": -5,
           "points": 8,
           "position": 11
         },
@@ -6486,13 +6778,13 @@
           "name": "Temptation Haaland",
           "logo": "assets/logos/team_6_11.jpeg",
           "coach": "Claudio",
-          "played": 9,
+          "played": 10,
           "wins": 1,
           "draws": 2,
-          "losses": 6,
+          "losses": 7,
           "gf": 7,
-          "ga": 18,
-          "gd": -11,
+          "ga": 19,
+          "gd": -12,
           "points": 5,
           "position": 12
         }
@@ -6515,6 +6807,26 @@
           "team_id": 6,
           "team_name": "Sporting Lisbronzi",
           "team_logo": "assets/logos/team_6_6.jpeg",
+          "goals": 8,
+          "assists": 3
+        },
+        {
+          "player_id": 75,
+          "name": "Thuram",
+          "role": "A",
+          "team_id": 7,
+          "team_name": "Hellas Madonna",
+          "team_logo": "assets/logos/team_6_7.jpeg",
+          "goals": 7,
+          "assists": 3
+        },
+        {
+          "player_id": 49,
+          "name": "Krstovic",
+          "role": "A",
+          "team_id": 1,
+          "team_name": "Extraction Team",
+          "team_logo": "assets/logos/team_6_1.jpeg",
           "goals": 7,
           "assists": 2
         },
@@ -6529,24 +6841,14 @@
           "assists": 4
         },
         {
-          "player_id": 49,
-          "name": "Krstovic",
-          "role": "A",
-          "team_id": 1,
-          "team_name": "Extraction Team",
-          "team_logo": "assets/logos/team_6_1.jpeg",
-          "goals": 6,
-          "assists": 2
-        },
-        {
-          "player_id": 75,
-          "name": "Thuram",
-          "role": "A",
-          "team_id": 7,
-          "team_name": "Hellas Madonna",
-          "team_logo": "assets/logos/team_6_7.jpeg",
+          "player_id": 168,
+          "name": "Rabiot",
+          "role": "C",
+          "team_id": 9,
+          "team_name": "Palermithanos",
+          "team_logo": "assets/logos/team_6_9.png",
           "goals": 5,
-          "assists": 3
+          "assists": 4
         },
         {
           "player_id": 213,
@@ -6579,6 +6881,16 @@
           "assists": 1
         },
         {
+          "player_id": 20,
+          "name": "Douvikas",
+          "role": "A",
+          "team_id": 5,
+          "team_name": "Atletico ma non troppo",
+          "team_logo": "assets/logos/team_6_5.png",
+          "goals": 5,
+          "assists": 0
+        },
+        {
           "player_id": 48,
           "name": "Esposito F.P.",
           "role": "A",
@@ -6599,14 +6911,14 @@
           "assists": 4
         },
         {
-          "player_id": 168,
-          "name": "Rabiot",
+          "player_id": 190,
+          "name": "Mora",
           "role": "C",
-          "team_id": 9,
-          "team_name": "Palermithanos",
-          "team_logo": "assets/logos/team_6_9.png",
+          "team_id": 10,
+          "team_name": "Pescaramanzia",
+          "team_logo": "assets/logos/team_6_10.jpeg",
           "goals": 4,
-          "assists": 4
+          "assists": 1
         },
         {
           "player_id": 165,
@@ -6639,16 +6951,6 @@
           "assists": 0
         },
         {
-          "player_id": 190,
-          "name": "Mora",
-          "role": "C",
-          "team_id": 10,
-          "team_name": "Pescaramanzia",
-          "team_logo": "assets/logos/team_6_10.jpeg",
-          "goals": 4,
-          "assists": 0
-        },
-        {
           "player_id": 274,
           "name": "Raimondo",
           "role": "A",
@@ -6657,6 +6959,16 @@
           "team_logo": "assets/logos/team_6_12.jpeg",
           "goals": 4,
           "assists": 0
+        },
+        {
+          "player_id": 41,
+          "name": "Paz N.",
+          "role": "C",
+          "team_id": 1,
+          "team_name": "Extraction Team",
+          "team_logo": "assets/logos/team_6_1.jpeg",
+          "goals": 3,
+          "assists": 4
         },
         {
           "player_id": 121,
@@ -6669,12 +6981,42 @@
           "assists": 2
         },
         {
+          "player_id": 175,
+          "name": "Soluè",
+          "role": "A",
+          "team_id": 9,
+          "team_name": "Palermithanos",
+          "team_logo": "assets/logos/team_6_9.png",
+          "goals": 3,
+          "assists": 2
+        },
+        {
+          "player_id": 270,
+          "name": "Adams C.",
+          "role": "A",
+          "team_id": 12,
+          "team_name": "Tibia e peroni",
+          "team_logo": "assets/logos/team_6_12.jpeg",
+          "goals": 3,
+          "assists": 0
+        },
+        {
           "player_id": 288,
           "name": "Bernardeschi",
           "role": "C",
           "team_id": 13,
           "team_name": "Yildiz-Astro",
           "team_logo": "assets/logos/team_6_13.jpeg",
+          "goals": 3,
+          "assists": 0
+        },
+        {
+          "player_id": 70,
+          "name": "Bobcek",
+          "role": "A",
+          "team_id": 7,
+          "team_name": "Hellas Madonna",
+          "team_logo": "assets/logos/team_6_7.jpeg",
           "goals": 3,
           "assists": 0
         },
@@ -6689,12 +7031,12 @@
           "assists": 0
         },
         {
-          "player_id": 20,
-          "name": "Douvikas",
+          "player_id": 173,
+          "name": "Martinez L.",
           "role": "A",
-          "team_id": 5,
-          "team_name": "Atletico ma non troppo",
-          "team_logo": "assets/logos/team_6_5.png",
+          "team_id": 9,
+          "team_name": "Palermithanos",
+          "team_logo": "assets/logos/team_6_9.png",
           "goals": 3,
           "assists": 0
         },
@@ -6729,6 +7071,26 @@
           "assists": 0
         },
         {
+          "player_id": 119,
+          "name": "Sucic P.",
+          "role": "C",
+          "team_id": 4,
+          "team_name": "New Team",
+          "team_logo": "assets/logos/team_6_4.jpeg",
+          "goals": 3,
+          "assists": 0
+        },
+        {
+          "player_id": 44,
+          "name": "Zaccagni",
+          "role": "C",
+          "team_id": 1,
+          "team_name": "Extraction Team",
+          "team_logo": "assets/logos/team_6_1.jpeg",
+          "goals": 2,
+          "assists": 6
+        },
+        {
           "player_id": 19,
           "name": "Schmid",
           "role": "C",
@@ -6739,32 +7101,12 @@
           "assists": 4
         },
         {
-          "player_id": 44,
-          "name": "Zaccagni",
-          "role": "C",
-          "team_id": 1,
-          "team_name": "Extraction Team",
-          "team_logo": "assets/logos/team_6_1.jpeg",
-          "goals": 2,
-          "assists": 4
-        },
-        {
           "player_id": 172,
           "name": "Kvernadze",
           "role": "A",
           "team_id": 9,
           "team_name": "Palermithanos",
           "team_logo": "assets/logos/team_6_9.png",
-          "goals": 2,
-          "assists": 3
-        },
-        {
-          "player_id": 41,
-          "name": "Paz N.",
-          "role": "C",
-          "team_id": 1,
-          "team_name": "Extraction Team",
-          "team_logo": "assets/logos/team_6_1.jpeg",
           "goals": 2,
           "assists": 3
         },
@@ -6859,12 +7201,32 @@
           "assists": 1
         },
         {
+          "player_id": 271,
+          "name": "Castro S.",
+          "role": "A",
+          "team_id": 12,
+          "team_name": "Tibia e peroni",
+          "team_logo": "assets/logos/team_6_12.jpeg",
+          "goals": 2,
+          "assists": 1
+        },
+        {
           "player_id": 141,
           "name": "Elmas",
           "role": "C",
           "team_id": 3,
           "team_name": "Old Towers",
           "team_logo": "assets/logos/team_6_3.jpeg",
+          "goals": 2,
+          "assists": 1
+        },
+        {
+          "player_id": 266,
+          "name": "Konè M.",
+          "role": "C",
+          "team_id": 12,
+          "team_name": "Tibia e peroni",
+          "team_logo": "assets/logos/team_6_12.jpeg",
           "goals": 2,
           "assists": 1
         },
@@ -6909,22 +7271,22 @@
           "assists": 1
         },
         {
+          "player_id": 69,
+          "name": "Zaniolo",
+          "role": "C",
+          "team_id": 7,
+          "team_name": "Hellas Madonna",
+          "team_logo": "assets/logos/team_6_7.jpeg",
+          "goals": 2,
+          "assists": 1
+        },
+        {
           "player_id": 45,
           "name": "Adams A.",
           "role": "A",
           "team_id": 1,
           "team_name": "Extraction Team",
           "team_logo": "assets/logos/team_6_1.jpeg",
-          "goals": 2,
-          "assists": 0
-        },
-        {
-          "player_id": 270,
-          "name": "Adams C.",
-          "role": "A",
-          "team_id": 12,
-          "team_name": "Tibia e peroni",
-          "team_logo": "assets/logos/team_6_12.jpeg",
           "goals": 2,
           "assists": 0
         },
@@ -7019,16 +7381,6 @@
           "assists": 0
         },
         {
-          "player_id": 266,
-          "name": "Konè M.",
-          "role": "C",
-          "team_id": 12,
-          "team_name": "Tibia e peroni",
-          "team_logo": "assets/logos/team_6_12.jpeg",
-          "goals": 2,
-          "assists": 0
-        },
-        {
           "player_id": 220,
           "name": "Kulenovic",
           "role": "A",
@@ -7045,16 +7397,6 @@
           "team_id": 6,
           "team_name": "Sporting Lisbronzi",
           "team_logo": "assets/logos/team_6_6.jpeg",
-          "goals": 2,
-          "assists": 0
-        },
-        {
-          "player_id": 173,
-          "name": "Martinez L.",
-          "role": "A",
-          "team_id": 9,
-          "team_name": "Palermithanos",
-          "team_logo": "assets/logos/team_6_9.png",
           "goals": 2,
           "assists": 0
         },
@@ -7095,26 +7437,6 @@
           "team_id": 4,
           "team_name": "New Team",
           "team_logo": "assets/logos/team_6_4.jpeg",
-          "goals": 2,
-          "assists": 0
-        },
-        {
-          "player_id": 119,
-          "name": "Sucic P.",
-          "role": "C",
-          "team_id": 4,
-          "team_name": "New Team",
-          "team_logo": "assets/logos/team_6_4.jpeg",
-          "goals": 2,
-          "assists": 0
-        },
-        {
-          "player_id": 69,
-          "name": "Zaniolo",
-          "role": "C",
-          "team_id": 7,
-          "team_name": "Hellas Madonna",
-          "team_logo": "assets/logos/team_6_7.jpeg",
           "goals": 2,
           "assists": 0
         },
@@ -7179,16 +7501,6 @@
           "assists": 2
         },
         {
-          "player_id": 175,
-          "name": "Soluè",
-          "role": "A",
-          "team_id": 9,
-          "team_name": "Palermithanos",
-          "team_logo": "assets/logos/team_6_9.png",
-          "goals": 1,
-          "assists": 2
-        },
-        {
           "player_id": 110,
           "name": "Tavares N.",
           "role": "D",
@@ -7235,16 +7547,6 @@
           "team_id": 9,
           "team_name": "Palermithanos",
           "team_logo": "assets/logos/team_6_9.png",
-          "goals": 1,
-          "assists": 1
-        },
-        {
-          "player_id": 271,
-          "name": "Castro S.",
-          "role": "A",
-          "team_id": 12,
-          "team_name": "Tibia e peroni",
-          "team_logo": "assets/logos/team_6_12.jpeg",
           "goals": 1,
           "assists": 1
         },
@@ -7345,6 +7647,16 @@
           "team_id": 13,
           "team_name": "Yildiz-Astro",
           "team_logo": "assets/logos/team_6_13.jpeg",
+          "goals": 1,
+          "assists": 0
+        },
+        {
+          "player_id": 237,
+          "name": "Berisha M.",
+          "role": "C",
+          "team_id": 11,
+          "team_name": "Temptation Haaland",
+          "team_logo": "assets/logos/team_6_11.jpeg",
           "goals": 1,
           "assists": 0
         },
@@ -7669,6 +7981,16 @@
           "assists": 3
         },
         {
+          "player_id": 289,
+          "name": "Diouf",
+          "role": "C",
+          "team_id": 13,
+          "team_name": "Yildiz-Astro",
+          "team_logo": "assets/logos/team_6_13.jpeg",
+          "goals": 0,
+          "assists": 3
+        },
+        {
           "player_id": 145,
           "name": "Zalewski",
           "role": "C",
@@ -7685,16 +8007,6 @@
           "team_id": 6,
           "team_name": "Sporting Lisbronzi",
           "team_logo": "assets/logos/team_6_6.jpeg",
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "player_id": 289,
-          "name": "Diouf",
-          "role": "C",
-          "team_id": 13,
-          "team_name": "Yildiz-Astro",
-          "team_logo": "assets/logos/team_6_13.jpeg",
           "goals": 0,
           "assists": 2
         },
@@ -8009,6 +8321,16 @@
           "assists": 1
         },
         {
+          "player_id": 219,
+          "name": "Zerbin",
+          "role": "C",
+          "team_id": 6,
+          "team_name": "Sporting Lisbronzi",
+          "team_logo": "assets/logos/team_6_6.jpeg",
+          "goals": 0,
+          "assists": 1
+        },
+        {
           "player_id": 62,
           "name": "Aboukhlal",
           "role": "C",
@@ -8079,16 +8401,6 @@
           "assists": 0
         },
         {
-          "player_id": 237,
-          "name": "Berisha M.",
-          "role": "C",
-          "team_id": 11,
-          "team_name": "Temptation Haaland",
-          "team_logo": "assets/logos/team_6_11.jpeg",
-          "goals": 0,
-          "assists": 0
-        },
-        {
           "player_id": 287,
           "name": "Bernabè",
           "role": "C",
@@ -8135,16 +8447,6 @@
           "team_id": 8,
           "team_name": "Invisibili",
           "team_logo": "assets/logos/team_6_8.jpeg",
-          "goals": 0,
-          "assists": 0
-        },
-        {
-          "player_id": 70,
-          "name": "Bobcek",
-          "role": "A",
-          "team_id": 7,
-          "team_name": "Hellas Madonna",
-          "team_logo": "assets/logos/team_6_7.jpeg",
           "goals": 0,
           "assists": 0
         },
@@ -9479,16 +9781,6 @@
           "assists": 0
         },
         {
-          "player_id": 219,
-          "name": "Zerbin",
-          "role": "C",
-          "team_id": 6,
-          "team_name": "Sporting Lisbronzi",
-          "team_logo": "assets/logos/team_6_6.jpeg",
-          "goals": 0,
-          "assists": 0
-        },
-        {
           "player_id": 236,
           "name": "Ziolkowski",
           "role": "D",
@@ -9500,6 +9792,16 @@
         }
       ],
       "league_assistmen": [
+        {
+          "player_id": 44,
+          "name": "Zaccagni",
+          "role": "C",
+          "team_id": 1,
+          "team_name": "Extraction Team",
+          "team_logo": "assets/logos/team_6_1.jpeg",
+          "goals": 2,
+          "assists": 6
+        },
         {
           "player_id": 135,
           "name": "Wesley",
@@ -9521,6 +9823,16 @@
           "assists": 4
         },
         {
+          "player_id": 168,
+          "name": "Rabiot",
+          "role": "C",
+          "team_id": 9,
+          "team_name": "Palermithanos",
+          "team_logo": "assets/logos/team_6_9.png",
+          "goals": 5,
+          "assists": 4
+        },
+        {
           "player_id": 167,
           "name": "Moreira",
           "role": "C",
@@ -9531,13 +9843,13 @@
           "assists": 4
         },
         {
-          "player_id": 168,
-          "name": "Rabiot",
+          "player_id": 41,
+          "name": "Paz N.",
           "role": "C",
-          "team_id": 9,
-          "team_name": "Palermithanos",
-          "team_logo": "assets/logos/team_6_9.png",
-          "goals": 4,
+          "team_id": 1,
+          "team_name": "Extraction Team",
+          "team_logo": "assets/logos/team_6_1.jpeg",
+          "goals": 3,
           "assists": 4
         },
         {
@@ -9547,16 +9859,6 @@
           "team_id": 5,
           "team_name": "Atletico ma non troppo",
           "team_logo": "assets/logos/team_6_5.png",
-          "goals": 2,
-          "assists": 4
-        },
-        {
-          "player_id": 44,
-          "name": "Zaccagni",
-          "role": "C",
-          "team_id": 1,
-          "team_name": "Extraction Team",
-          "team_logo": "assets/logos/team_6_1.jpeg",
           "goals": 2,
           "assists": 4
         },
@@ -9581,13 +9883,23 @@
           "assists": 4
         },
         {
+          "player_id": 224,
+          "name": "Malen",
+          "role": "A",
+          "team_id": 6,
+          "team_name": "Sporting Lisbronzi",
+          "team_logo": "assets/logos/team_6_6.jpeg",
+          "goals": 8,
+          "assists": 3
+        },
+        {
           "player_id": 75,
           "name": "Thuram",
           "role": "A",
           "team_id": 7,
           "team_name": "Hellas Madonna",
           "team_logo": "assets/logos/team_6_7.jpeg",
-          "goals": 5,
+          "goals": 7,
           "assists": 3
         },
         {
@@ -9597,16 +9909,6 @@
           "team_id": 9,
           "team_name": "Palermithanos",
           "team_logo": "assets/logos/team_6_9.png",
-          "goals": 2,
-          "assists": 3
-        },
-        {
-          "player_id": 41,
-          "name": "Paz N.",
-          "role": "C",
-          "team_id": 1,
-          "team_name": "Extraction Team",
-          "team_logo": "assets/logos/team_6_1.jpeg",
           "goals": 2,
           "assists": 3
         },
@@ -9651,6 +9953,16 @@
           "assists": 3
         },
         {
+          "player_id": 289,
+          "name": "Diouf",
+          "role": "C",
+          "team_id": 13,
+          "team_name": "Yildiz-Astro",
+          "team_logo": "assets/logos/team_6_13.jpeg",
+          "goals": 0,
+          "assists": 3
+        },
+        {
           "player_id": 145,
           "name": "Zalewski",
           "role": "C",
@@ -9661,23 +9973,13 @@
           "assists": 3
         },
         {
-          "player_id": 224,
-          "name": "Malen",
-          "role": "A",
-          "team_id": 6,
-          "team_name": "Sporting Lisbronzi",
-          "team_logo": "assets/logos/team_6_6.jpeg",
-          "goals": 7,
-          "assists": 2
-        },
-        {
           "player_id": 49,
           "name": "Krstovic",
           "role": "A",
           "team_id": 1,
           "team_name": "Extraction Team",
           "team_logo": "assets/logos/team_6_1.jpeg",
-          "goals": 6,
+          "goals": 7,
           "assists": 2
         },
         {
@@ -9687,6 +9989,16 @@
           "team_id": 4,
           "team_name": "New Team",
           "team_logo": "assets/logos/team_6_4.jpeg",
+          "goals": 3,
+          "assists": 2
+        },
+        {
+          "player_id": 175,
+          "name": "Soluè",
+          "role": "A",
+          "team_id": 9,
+          "team_name": "Palermithanos",
+          "team_logo": "assets/logos/team_6_9.png",
           "goals": 3,
           "assists": 2
         },
@@ -9801,16 +10113,6 @@
           "assists": 2
         },
         {
-          "player_id": 175,
-          "name": "Soluè",
-          "role": "A",
-          "team_id": 9,
-          "team_name": "Palermithanos",
-          "team_logo": "assets/logos/team_6_9.png",
-          "goals": 1,
-          "assists": 2
-        },
-        {
           "player_id": 110,
           "name": "Tavares N.",
           "role": "D",
@@ -9837,16 +10139,6 @@
           "team_id": 6,
           "team_name": "Sporting Lisbronzi",
           "team_logo": "assets/logos/team_6_6.jpeg",
-          "goals": 0,
-          "assists": 2
-        },
-        {
-          "player_id": 289,
-          "name": "Diouf",
-          "role": "C",
-          "team_id": 13,
-          "team_name": "Yildiz-Astro",
-          "team_logo": "assets/logos/team_6_13.jpeg",
           "goals": 0,
           "assists": 2
         },
@@ -9971,6 +10263,16 @@
           "assists": 1
         },
         {
+          "player_id": 190,
+          "name": "Mora",
+          "role": "C",
+          "team_id": 10,
+          "team_name": "Pescaramanzia",
+          "team_logo": "assets/logos/team_6_10.jpeg",
+          "goals": 4,
+          "assists": 1
+        },
+        {
           "player_id": 56,
           "name": "Carlos Augusto",
           "role": "D",
@@ -9981,12 +10283,32 @@
           "assists": 1
         },
         {
+          "player_id": 271,
+          "name": "Castro S.",
+          "role": "A",
+          "team_id": 12,
+          "team_name": "Tibia e peroni",
+          "team_logo": "assets/logos/team_6_12.jpeg",
+          "goals": 2,
+          "assists": 1
+        },
+        {
           "player_id": 141,
           "name": "Elmas",
           "role": "C",
           "team_id": 3,
           "team_name": "Old Towers",
           "team_logo": "assets/logos/team_6_3.jpeg",
+          "goals": 2,
+          "assists": 1
+        },
+        {
+          "player_id": 266,
+          "name": "Konè M.",
+          "role": "C",
+          "team_id": 12,
+          "team_name": "Tibia e peroni",
+          "team_logo": "assets/logos/team_6_12.jpeg",
           "goals": 2,
           "assists": 1
         },
@@ -10031,6 +10353,16 @@
           "assists": 1
         },
         {
+          "player_id": 69,
+          "name": "Zaniolo",
+          "role": "C",
+          "team_id": 7,
+          "team_name": "Hellas Madonna",
+          "team_logo": "assets/logos/team_6_7.jpeg",
+          "goals": 2,
+          "assists": 1
+        },
+        {
           "player_id": 187,
           "name": "Adopo",
           "role": "C",
@@ -10057,16 +10389,6 @@
           "team_id": 9,
           "team_name": "Palermithanos",
           "team_logo": "assets/logos/team_6_9.png",
-          "goals": 1,
-          "assists": 1
-        },
-        {
-          "player_id": 271,
-          "name": "Castro S.",
-          "role": "A",
-          "team_id": 12,
-          "team_name": "Tibia e peroni",
-          "team_logo": "assets/logos/team_6_12.jpeg",
           "goals": 1,
           "assists": 1
         },
@@ -10361,6 +10683,26 @@
           "assists": 1
         },
         {
+          "player_id": 219,
+          "name": "Zerbin",
+          "role": "C",
+          "team_id": 6,
+          "team_name": "Sporting Lisbronzi",
+          "team_logo": "assets/logos/team_6_6.jpeg",
+          "goals": 0,
+          "assists": 1
+        },
+        {
+          "player_id": 20,
+          "name": "Douvikas",
+          "role": "A",
+          "team_id": 5,
+          "team_name": "Atletico ma non troppo",
+          "team_logo": "assets/logos/team_6_5.png",
+          "goals": 5,
+          "assists": 0
+        },
+        {
           "player_id": 48,
           "name": "Esposito F.P.",
           "role": "A",
@@ -10401,16 +10743,6 @@
           "assists": 0
         },
         {
-          "player_id": 190,
-          "name": "Mora",
-          "role": "C",
-          "team_id": 10,
-          "team_name": "Pescaramanzia",
-          "team_logo": "assets/logos/team_6_10.jpeg",
-          "goals": 4,
-          "assists": 0
-        },
-        {
           "player_id": 274,
           "name": "Raimondo",
           "role": "A",
@@ -10421,12 +10753,32 @@
           "assists": 0
         },
         {
+          "player_id": 270,
+          "name": "Adams C.",
+          "role": "A",
+          "team_id": 12,
+          "team_name": "Tibia e peroni",
+          "team_logo": "assets/logos/team_6_12.jpeg",
+          "goals": 3,
+          "assists": 0
+        },
+        {
           "player_id": 288,
           "name": "Bernardeschi",
           "role": "C",
           "team_id": 13,
           "team_name": "Yildiz-Astro",
           "team_logo": "assets/logos/team_6_13.jpeg",
+          "goals": 3,
+          "assists": 0
+        },
+        {
+          "player_id": 70,
+          "name": "Bobcek",
+          "role": "A",
+          "team_id": 7,
+          "team_name": "Hellas Madonna",
+          "team_logo": "assets/logos/team_6_7.jpeg",
           "goals": 3,
           "assists": 0
         },
@@ -10441,12 +10793,12 @@
           "assists": 0
         },
         {
-          "player_id": 20,
-          "name": "Douvikas",
+          "player_id": 173,
+          "name": "Martinez L.",
           "role": "A",
-          "team_id": 5,
-          "team_name": "Atletico ma non troppo",
-          "team_logo": "assets/logos/team_6_5.png",
+          "team_id": 9,
+          "team_name": "Palermithanos",
+          "team_logo": "assets/logos/team_6_9.png",
           "goals": 3,
           "assists": 0
         },
@@ -10481,22 +10833,22 @@
           "assists": 0
         },
         {
+          "player_id": 119,
+          "name": "Sucic P.",
+          "role": "C",
+          "team_id": 4,
+          "team_name": "New Team",
+          "team_logo": "assets/logos/team_6_4.jpeg",
+          "goals": 3,
+          "assists": 0
+        },
+        {
           "player_id": 45,
           "name": "Adams A.",
           "role": "A",
           "team_id": 1,
           "team_name": "Extraction Team",
           "team_logo": "assets/logos/team_6_1.jpeg",
-          "goals": 2,
-          "assists": 0
-        },
-        {
-          "player_id": 270,
-          "name": "Adams C.",
-          "role": "A",
-          "team_id": 12,
-          "team_name": "Tibia e peroni",
-          "team_logo": "assets/logos/team_6_12.jpeg",
           "goals": 2,
           "assists": 0
         },
@@ -10591,16 +10943,6 @@
           "assists": 0
         },
         {
-          "player_id": 266,
-          "name": "Konè M.",
-          "role": "C",
-          "team_id": 12,
-          "team_name": "Tibia e peroni",
-          "team_logo": "assets/logos/team_6_12.jpeg",
-          "goals": 2,
-          "assists": 0
-        },
-        {
           "player_id": 220,
           "name": "Kulenovic",
           "role": "A",
@@ -10617,16 +10959,6 @@
           "team_id": 6,
           "team_name": "Sporting Lisbronzi",
           "team_logo": "assets/logos/team_6_6.jpeg",
-          "goals": 2,
-          "assists": 0
-        },
-        {
-          "player_id": 173,
-          "name": "Martinez L.",
-          "role": "A",
-          "team_id": 9,
-          "team_name": "Palermithanos",
-          "team_logo": "assets/logos/team_6_9.png",
           "goals": 2,
           "assists": 0
         },
@@ -10671,26 +11003,6 @@
           "assists": 0
         },
         {
-          "player_id": 119,
-          "name": "Sucic P.",
-          "role": "C",
-          "team_id": 4,
-          "team_name": "New Team",
-          "team_logo": "assets/logos/team_6_4.jpeg",
-          "goals": 2,
-          "assists": 0
-        },
-        {
-          "player_id": 69,
-          "name": "Zaniolo",
-          "role": "C",
-          "team_id": 7,
-          "team_name": "Hellas Madonna",
-          "team_logo": "assets/logos/team_6_7.jpeg",
-          "goals": 2,
-          "assists": 0
-        },
-        {
           "player_id": 262,
           "name": "Basic",
           "role": "C",
@@ -10727,6 +11039,16 @@
           "team_id": 13,
           "team_name": "Yildiz-Astro",
           "team_logo": "assets/logos/team_6_13.jpeg",
+          "goals": 1,
+          "assists": 0
+        },
+        {
+          "player_id": 237,
+          "name": "Berisha M.",
+          "role": "C",
+          "team_id": 11,
+          "team_name": "Temptation Haaland",
+          "team_logo": "assets/logos/team_6_11.jpeg",
           "goals": 1,
           "assists": 0
         },
@@ -11081,16 +11403,6 @@
           "assists": 0
         },
         {
-          "player_id": 237,
-          "name": "Berisha M.",
-          "role": "C",
-          "team_id": 11,
-          "team_name": "Temptation Haaland",
-          "team_logo": "assets/logos/team_6_11.jpeg",
-          "goals": 0,
-          "assists": 0
-        },
-        {
           "player_id": 287,
           "name": "Bernabè",
           "role": "C",
@@ -11137,16 +11449,6 @@
           "team_id": 8,
           "team_name": "Invisibili",
           "team_logo": "assets/logos/team_6_8.jpeg",
-          "goals": 0,
-          "assists": 0
-        },
-        {
-          "player_id": 70,
-          "name": "Bobcek",
-          "role": "A",
-          "team_id": 7,
-          "team_name": "Hellas Madonna",
-          "team_logo": "assets/logos/team_6_7.jpeg",
           "goals": 0,
           "assists": 0
         },
@@ -12477,16 +12779,6 @@
           "team_id": 1,
           "team_name": "Extraction Team",
           "team_logo": "assets/logos/team_6_1.jpeg",
-          "goals": 0,
-          "assists": 0
-        },
-        {
-          "player_id": 219,
-          "name": "Zerbin",
-          "role": "C",
-          "team_id": 6,
-          "team_name": "Sporting Lisbronzi",
-          "team_logo": "assets/logos/team_6_6.jpeg",
           "goals": 0,
           "assists": 0
         },
@@ -12545,6 +12837,20 @@
             "away_name": "Extraction Team",
             "home_score": 5,
             "away_score": 0
+          },
+          {
+            "match_id": 63,
+            "round_no": 10,
+            "match_date": "30/11/2026",
+            "team_id": 7,
+            "team_name": "Hellas Madonna",
+            "opponent_id": 9,
+            "opponent_name": "Palermithanos",
+            "goals": 5,
+            "home_name": "Hellas Madonna",
+            "away_name": "Palermithanos",
+            "home_score": 5,
+            "away_score": 3
           }
         ]
       },
